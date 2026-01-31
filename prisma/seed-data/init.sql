@@ -1,0 +1,2 @@
+-- This file exists to satisfy Docker init requirement
+-- Prisma seed will be run manually after migration
